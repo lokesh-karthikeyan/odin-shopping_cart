@@ -1,0 +1,68 @@
+.hero {
+  height: 100%;
+  width: 100%;
+  background-image: url('../../assets/images/shopping-cart_hero-img.jpg');
+  background-position: center;
+  background-size: cover;
+  anchor-name: --hero;
+  position: relative;
+  padding-block: 0.5em;
+  border-radius: 0.5em;
+  display: flex;
+  justify-content: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  position-anchor: --hero;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: lch(63.31% 14.51 303.44 / 0.7);
+  z-index: 1;
+}
+
+.hero>* {
+  position: relative;
+  z-index: 2;
+}
+
+.homePage {
+  display: flex;
+  align-items: center;
+  color: var(--bg-color-dark);
+  flex-direction: column;
+  width: 100%;
+  padding-top: 10em;
+  text-align: center;
+  max-width: 85ch;
+}
+
+.header {
+  font-size: var(--fs-4xl);
+}
+
+.text {
+  font-size: var(--fs-xl);
+  text-align: center;
+  font-weight: 600;
+  padding-top: 2em;
+}
+
+.btn {
+  margin-top: 3em;
+  cursor: pointer;
+  font-size: var(--fs-2xl);
+  padding: 0.5em 2em;
+  background: var(--bg-color-dark);
+  color: var(--bg-color-light);
+  transition: background 0.3s ease, color 0.3s ease;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: var(--btn-color-light);
+  color: var(--bg-color-dark);
+}
