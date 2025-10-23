@@ -1,0 +1,48 @@
+:root {
+  --fs-s: 0.875rem;
+  --fs-m: 1rem;
+  --fs-l: 1.125rem;
+  --fs-xl: 1.3125rem;
+  --fs-2xl: 1.5rem;
+  --fs-3xl: 2rem;
+  --fs-4xl: 3rem;
+
+  --system-ui:
+    system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+  --bg-color-dark: lch(21.28% 33.17 297.75);
+  --bg-color-light: lch(63.31% 14.51 303.44);
+  --btn-color-light: lch(69.98% 56.9 42.29);
+  --btn-color-dark: lch(41.57% 36.13 28.1);
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url('../assets/fonts/lato-regular-webfont.woff2') format('woff2'),
+    url('../assets/fonts/lato-regular-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "Lato", var(--system-ui);
+  background: var(--bg-color-dark);
+  color: white;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+button {
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+#root {
+  max-width: 80%;
+  margin: 0 auto;
+}
