@@ -1,0 +1,8 @@
+.footer {
+  width: 100%;
+  color: var(--btn-color-light);
+  text-align: right;
+  padding-block: 1em;
+  letter-spacing: 0.2em;
+  border-top: solid 1px var(--bg-color-light);
+}
