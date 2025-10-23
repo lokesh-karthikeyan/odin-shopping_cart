@@ -1,0 +1,22 @@
+.navLinks {
+  display: flex;
+  flex-direction: column;
+  max-width: 200px;
+  position: absolute;
+  position-anchor: --menu;
+  text-align: right;
+  top: 2.97em;
+  z-index: 2;
+  background: var(--bg-color-dark);
+  right: 10%;
+  height: 100%;
+  gap: 1em;
+}
+
+.navLinks a {
+  padding-inline: 1em;
+}
+
+.navLinks a:hover {
+  background: var(--btn-color-dark);
+}
