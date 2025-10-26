@@ -20,3 +20,19 @@
 .navLinks a:hover {
   background: var(--btn-color-dark);
 }
+
+.cartBtn {
+  anchor-name: --cart-sidebar;
+}
+
+.cartCount {
+  position-anchor: --cart-sidebar;
+  position: absolute;
+  border-radius: 50%;
+  width: 1.6em;
+  aspect-ratio: 1 / 1;
+  font-size: var(--fs-s);
+  color: var(--bg-color-dark);
+  background-color: var(--bg-color-light);
+  text-align: center;
+}
