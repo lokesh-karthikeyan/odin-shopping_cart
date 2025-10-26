@@ -1,0 +1,75 @@
+.itemContainer {
+  max-width: 75%;
+  display: flex;
+  border: solid 0.2em var(--bg-color-light);
+  width: 100%;
+  margin: 0 auto;
+  padding: 1em;
+  border-radius: 0.5em;
+}
+
+.imageContainer {
+  width: 10em;
+}
+
+.imageContainer img {
+  aspect-ratio: 1 / 1;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.productInfoContainer {
+  color: var(--bg-color-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.productTitle h4 {
+  font-weight: 900;
+  font-size: var(--fs-2xl);
+}
+
+.priceContainer {
+  margin-top: auto;
+}
+
+.price h6 {
+  font-size: var(--fs-2xl);
+  color: var(--bg-color-light);
+}
+
+.price h6::before {
+  content: '₹';
+  color: var(--bg-color-light);
+}
+
+.removeItemContainer {
+  display: flex;
+  gap: 1em;
+}
+
+.removeItemContainer input {
+  border: none;
+  outline: none;
+  background: var(--bg-color-dark);
+  color: var(--bg-color-light);
+  border: solid 2px var(--bg-color-light);
+  border-radius: 0.3em;
+  text-align: center;
+}
+
+.removeItemContainer button {
+  width: 100%;
+  font-weight: 900;
+  border-radius: 0.4em;
+  cursor: pointer;
+  background: cornflowerblue;
+  padding: 0.5em 1em;
+  max-width: fit-content;
+}
+
+.removeItemContainer .removeItem {
+  background: var(--btn-color-light);
+}
