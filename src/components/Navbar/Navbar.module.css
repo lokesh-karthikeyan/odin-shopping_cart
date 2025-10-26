@@ -1,0 +1,139 @@
+.navbar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  justify-content: space-between;
+  padding-block: 0.6em;
+  font-size: var(--fs-3xl);
+  font-weight: 900;
+  align-items: center;
+  border-bottom: solid 1px var(--bg-color-light);
+}
+
+.navbar a {
+  color: var(--bg-color-light);
+}
+
+.alignRight {
+  display: flex;
+  justify-content: end;
+  font-size: var(--fs-2xl);
+  font-weight: 600;
+}
+
+.navLinks {
+  display: flex;
+  gap: 5em;
+}
+
+.navLinks a {
+  padding-inline: 0.5em;
+  transition: box-shadow 0.3s ease;
+}
+
+.navLinks a:hover {
+  box-shadow: inset 0 -2px 0 var(--btn-color-light);
+}
+
+.hamburgerContainer {
+  display: none;
+  anchor-name: --menu;
+}
+
+.hamburgerBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  transition: background 0.3s ease;
+  border-radius: 0.2em;
+  cursor: pointer;
+}
+
+.hamburger {
+  height: 5px;
+  background: var(--bg-color-light);
+  width: 1.5em;
+  display: inline-block;
+  border-radius: 1.2em;
+  transition: background 0.3s ease, transform 0.3s ease;
+  position: relative;
+  anchor-name: --hamburger;
+}
+
+.hamburger::before,
+.hamburger::after {
+  content: '';
+  height: 5px;
+  background: var(--bg-color-light);
+  width: 1.5em;
+  display: inline-block;
+  border-radius: 1.2em;
+  transition: background 0.3s ease, transform 0.3s ease;
+  position: absolute;
+  position-anchor: --hamburger;
+  left: 0;
+}
+
+.hamburger::before {
+  top: -0.5em;
+}
+
+.hamburger::after {
+  top: 0.5em;
+}
+
+.open {
+  background: transparent;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.open::before {
+  transform: rotate(45deg);
+  transition: background 0.3s ease, transform 0.3s ease;
+  top: 0;
+}
+
+.open::after {
+  transform: rotate(-45deg);
+  top: 0;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.hamburgerBtn:hover .hamburger {
+  background: var(--btn-color-light);
+}
+
+.hamburgerBtn:hover .open {
+  background: transparent;
+}
+
+.hamburgerBtn:hover .hamburger::before,
+.hamburgerBtn:hover .hamburger::after {
+  background: var(--btn-color-light);
+}
+
+.cartBtn {
+  anchor-name: --cart-nav;
+}
+
+.cartCount {
+  position-anchor: --cart-nav;
+  position: absolute;
+  border-radius: 50%;
+  width: 1.6em;
+  aspect-ratio: 1 / 1;
+  font-size: var(--fs-s);
+  color: var(--bg-color-dark);
+  background-color: var(--bg-color-light);
+  text-align: center;
+}
+
+@media screen and (max-width: 900px) {
+  .navLinks {
+    display: none;
+  }
+
+  .hamburgerContainer {
+    display: unset;
+  }
+}
