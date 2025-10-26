@@ -1,0 +1,74 @@
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  justify-content: center;
+  border: solid 0.2em var(--bg-color-light);
+  border-radius: 0.5em;
+  padding: 1em;
+  ;
+}
+
+.imageContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageContainer img {
+  aspect-ratio: 1 / 1;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.productTitleContainer {
+  color: var(--bg-color-light);
+}
+
+.productTitleContainer h4 {
+  font-weight: 900;
+}
+
+.priceContainer {
+  margin-top: auto;
+}
+
+.priceContainer h6 {
+  font-size: var(--fs-2xl);
+  color: var(--bg-color-light);
+}
+
+.priceContainer h6::before {
+  content: '₹';
+  color: var(--bg-color-light);
+}
+
+.purchaseBtn {
+  display: flex;
+  gap: 1em;
+}
+
+.purchaseBtn input {
+  border: none;
+  outline: none;
+  background: var(--bg-color-dark);
+  color: var(--bg-color-light);
+  border: solid 2px var(--bg-color-light);
+  border-radius: 0.3em;
+  text-align: center;
+}
+
+.purchaseBtn button {
+  width: 100%;
+  font-weight: 900;
+  border-radius: 0.4em;
+  cursor: pointer;
+  background: cornflowerblue;
+  padding: 0.5em 1em;
+}
+
+.purchaseBtn .removeBtn {
+  background: var(--btn-color-light);
+}
