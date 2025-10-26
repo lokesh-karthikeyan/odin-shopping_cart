@@ -6,6 +6,7 @@
   margin: 0 auto;
   padding: 1em;
   border-radius: 0.5em;
+  flex-wrap: wrap;
 }
 
 .imageContainer {
@@ -72,4 +73,10 @@
 
 .removeItemContainer .removeItem {
   background: var(--btn-color-light);
+}
+
+@media (max-width: 750px) {
+  .itemContainer {
+    justify-content: center;
+  }
 }
