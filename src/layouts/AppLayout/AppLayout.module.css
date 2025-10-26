@@ -1,0 +1,11 @@
+.mainBody {
+  display: flex;
+  flex-direction: column;
+  height: 100svh;
+  padding-inline: 1.2em;
+}
+
+.mainContent {
+  flex: 1;
+  padding-block: 0.5em;
+}
