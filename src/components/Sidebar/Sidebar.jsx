@@ -3,7 +3,7 @@ import styles from './Sidebar.module.css'
 import { useShop } from "../../contexts/ShopContext"
 
 const Sidebar = () => {
-  const { cart } = useShop();
+  const { cart = {} } = useShop() || {};
 
   return (
     <div className={styles.navLinks}>
