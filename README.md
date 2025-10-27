@@ -1,18 +1,23 @@
-# React + Vite
+# The Odin Project - Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Simple e-commerce site that was built using *React routers*.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🏠 **Home Page:** A welcoming landing page with visuals and introductory content.
 
-## React Compiler
+- 🛍️ **Shop Page:** Browse products fetched from FakeStore API, adjust quantities, and add items to your cart.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- 🛒 **Cart Page:** View selected items, update quantities, or remove products entirely.
 
-Note: This will impact Vite dev & build performances.
+- 🔄 **Live Cart Updates:** Cart item count updates in real time across all pages.
 
-## Expanding the ESLint configuration
+- 🧪 **Test Coverage:** Built with React Testing Library to ensure reliability and maintainability.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🎨 **Styled Components:** Clean and responsive design using CSS modules and custom styling.
+
+## Credits
+
+- Thanks to [Google fonts](https://fonts.google.com/) for providing [Lato font](https://fonts.google.com/specimen/Lato) for this site.
+- Thanks to [FakeStore API](https://fakestoreapi.com/) for providing products data.
+- Acknowledgement to [Pexels](https://pixabay.com/users/pexels-2286921/) and [Pixabay](https://pixabay.com/) for the [image](https://pixabay.com/photos/hangers-clothing-shopping-market-1850082/) used in this site.
