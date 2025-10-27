@@ -6,7 +6,7 @@
   position-anchor: --menu;
   text-align: right;
   top: 2.97em;
-  z-index: 2;
+  z-index: 5;
   background: var(--bg-color-dark);
   right: 10%;
   height: 100%;
